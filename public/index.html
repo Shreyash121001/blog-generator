@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Blog Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Blog Generator</h1>
+            <p>Transform your ideas into well-written blog posts</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="prompt-input">Enter your blog topic:</label>
+                <textarea 
+                    id="prompt-input" 
+                    placeholder="e.g., The benefits of renewable energy, How to learn programming, The future of artificial intelligence..."
+                    rows="3"
+                ></textarea>
+                <button id="generate-btn" onclick="generateBlog()">
+                    Generate Blog
+                </button>
+            </div>
+
+            <div class="output-section">
+                <div class="output-header">
+                    <h3>Generated Blog</h3>
+                    <button id="copy-btn" onclick="copyToClipboard()" disabled>
+                        Copy to Clipboard
+                    </button>
+                </div>
+                <div id="output-content" class="output-content">
+                    <p class="placeholder">Your generated blog will appear here...</p>
+                </div>
+            </div>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Generating your blog post...</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
